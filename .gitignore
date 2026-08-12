@@ -1,0 +1,38 @@
+.env.txt
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+uploads/*.pdf
+vectorstore/*
+logs/*.log
+!uploads/.gitkeep
+!vectorstore/.gitkeep
+!logs/.gitkeep
+
+
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# RAG generated data
+uploads/
+vectorstore/
+logs/
+
+# IDE
+.vscode/
+.idea/
